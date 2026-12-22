@@ -1,0 +1,6 @@
+{
+  "name": "NexOps Commerce",
+  "description": "Production-ready private e-commerce operations, inventory management, multi-tier reseller portal, order processing, and profit analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
